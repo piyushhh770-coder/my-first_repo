@@ -1,0 +1,117 @@
+
+
+.nav{
+    display: flex;
+    background-color: rgb(4, 4, 73);
+    color: white;
+    gap: 70px;
+    height: 60px;
+}
+
+.nav img{
+    height: 60px;
+}
+
+.nav2 {
+    display: flex;
+    background-color: rgb(57, 54, 62);
+    color: white;
+    gap: 70px;
+    height: 40px;
+}
+.images {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    
+}
+.gifs {
+    display: grid;
+        grid-template-columns: repeat(5,minmax(0,1fr));
+        gap: 10px;
+
+
+    
+}
+.gifs img {
+    border-radius: 5%;
+    height: 500px;
+    width: 300px;
+}
+.gifs video {
+    border-radius: 5%;
+       height: 500px;
+    width: 300px;
+}
+
+.img {
+    border-radius: 50%;
+}
+.grid {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    border: 10px;
+
+    border: 1px gray solid;
+    border-radius: 5%;
+    text-align: center;
+}
+
+.child_grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+.child_grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio:1;
+    object-fit: contain;
+    border-radius: 5%;
+    &:hover {
+        transform: scale(1.1);
+
+    }
+}
+
+.deals{
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 10px;
+}
+
+
+.last{
+    display: block;
+    color: white;
+    background-color:  rgb(23, 23, 73);
+    height: 500px;
+    text-align: center;
+    
+}
+.one{
+    background-color:rgb(39, 39, 119);
+    height: 40px;
+    margin-top: 10px;
+}
+.three{
+    display:flex;
+    justify-content: center;
+}
+.two{
+    display: inline-block;
+    margin: 50px;
+    height:300px
+}
+.two a {
+    display: block;
+    color:white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.four{
+    display: block;
+    background-color: rgb(21, 21, 39);
+}
